@@ -1,8 +1,8 @@
 # dcit201-assignment1-java--22459521-
 
-Name:Fred Opoku-Asare
+Name: Fred Opoku-Asare
 Student ID: 22459521
-Repository:https://github.com/<kojoopokuasare-cmyk>/dcit201-assignment1-java-<22459521>
+Repository: https://github.com/<kojoopokuasare-cmyk>/dcit201-assignment1-java-<22459521>
 
 ## Question 1: Encapsulation (Mobile Money Wallet)
 
