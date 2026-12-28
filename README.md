@@ -22,7 +22,7 @@ Withdraw 1000 with correct PIN: SUCCESS
 Transfer 500 from Ama to Kofi: SUCCESS
 Kofi withdraws 900 (more than balance): REJECTED
 Ama withdraws 4000 (breaks daily limit): REJECTED
-Ama changes PIN from 1234 to 4321: SUCCESS
+Ama changes PIN from 2134 to 4321: SUCCESS
 Invalid phone number caught: Phone number must be 10 digits starting with 0
 
 Ama Mensah (024****567): GHS 6500.00
@@ -170,3 +170,5 @@ NotificationTest.java:4: error: Notification is abstract; cannot be instantiated
 `Notification` is an abstract class because all channels share state (`recipient`, `message`) and code (the getters and `send()`), and every channel is a kind of notification.
 
 `Schedulable` is an interface because it is only an ability that some channels have. SMS and email can be scheduled but push cannot, and a class can implement an interface while still extending `Notification`.
+
+*I used AI tools to review the code to make sure there were no issues.*
